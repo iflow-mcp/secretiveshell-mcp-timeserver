@@ -38,7 +38,7 @@ async def handle_read_resource(uri: AnyUrl) -> str:
             # TODO: perhaps we should use templates to allow the client to use time values other then "now"
             raise ValueError(f"Unsupported time: {time}")
 
-        return f"YYYY-MM-DD HH:MM:SS {dt.strftime("%Y-%m-%d %H:%M:%S")}"
+        return f"YYYY-MM-DD HH:MM:SS {dt.strftime('%Y-%m-%d %H:%M:%S')}"
 
     raise ValueError(f"Unsupported URI scheme: {uri.scheme}")
 
